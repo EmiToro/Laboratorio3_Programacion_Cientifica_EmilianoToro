@@ -204,7 +204,7 @@ with resultados:
     st.dataframe(resumen)
 
     st.write(
-        f"La aplicacion comienza con el umbral {umbral_elegido}, valor con el que se midieron las {len(datos)] fotos y se obtuvo "
+        f"La aplicacion comienza con el umbral {umbral_elegido}, valor con el que se midieron las {len(datos)} fotos y se obtuvo "
         f"un error promedio de {promedios[umbral_elegido]:.2f} grados. "
         "Finalmente se eligio el menor promedio entre los umbrales que midieron todas las fotos del experimento."
     )
