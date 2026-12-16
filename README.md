@@ -23,7 +23,7 @@ El desarrollo y la experimentación se realizaron en el servidor de la UCN. Desd
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install --only-binary=:all: numpy pandas pillow scikit-learn streamlit graphviz
 mkdir -p resultados
 python analisis.py
 ```
