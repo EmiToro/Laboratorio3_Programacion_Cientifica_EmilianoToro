@@ -102,7 +102,7 @@ with medir:
         marcada = dibujarEje(imagen, mascara, angulo)
         mascara_visible = mascara.astype("uint8") * 255
 
-        st.metric(f"Inclinacion calculada: {angulo:.1f} grados.")
+        st.metric("Inclinacion calculada:", f"{angulo:.1f} grados.")
 
         izquierda, derecha = st.columns(2)
         izquierda.image(marcada, caption="La linea roja indicara el eje calculado del lapiz.")
