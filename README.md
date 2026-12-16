@@ -6,7 +6,7 @@ La aplicación mide la inclinación de un lápiz oscuro sobre una hoja blanca. O
 
 ## Ejecutar la aplicación
 
-Descarga o clona el repositorio y abre una terminal en la carpeta que contiene `app.py`. Para usar un entorno virtual en Windows, ejecuta en PowerShell:
+Descarga o realiza clonacion de el repositorio y abre una terminal en la carpeta que contiene `app.py`. Para usar un entorno virtual en Windows, ejecuta en PowerShell:
 
 ```powershell
 py -m venv .venv
