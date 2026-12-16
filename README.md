@@ -10,7 +10,7 @@ Descarga o clona el repositorio y abre una terminal en la carpeta que contiene `
 
 ```powershell
 py -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+python -m pip install --only-binary=:all: numpy pandas pillow scikit-learn streamlit graphviz
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
