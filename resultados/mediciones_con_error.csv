@@ -1,0 +1,8 @@
+foto,referencia,medido,condicion,error_absoluto
+45_01,45,44.4,Mi pieza sin luz directa,0.6
+45_02,45,44.4,Habitacion con luz directa,0.6
+90_01,90,90.1,Mi pieza sin luz directa,0.1
+90_02,90,90.5,Mi pieza sin luz directa,0.5
+90_03,90,88.4,Habitacion con luz directa,1.6
+120_01,120,137.1,Habitacion con luz directa,17.1
+120_02,120,133.3,Mi pieza sin luz directa,13.3
